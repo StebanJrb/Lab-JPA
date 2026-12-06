@@ -13,7 +13,7 @@
         <dependency>
             <groupId>org.eclipse.jetty</groupId>
             <artifactId>jetty-servlet</artifactId>
-            <version>7.6.21.v20160908</version>
+            <version>11.0.26</version>
         </dependency>
 
         <!-- Jersey -->
@@ -76,7 +76,7 @@
         <dependency>
             <groupId>org.eclipse.jetty</groupId>
             <artifactId>jetty-webapp</artifactId>
-            <version>7.6.0.v20120127</version>
+            <version>9.4.33.v20201020</version>
             <type>jar</type>
         </dependency>
         <dependency>
